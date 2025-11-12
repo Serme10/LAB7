@@ -1,0 +1,17 @@
+#pagina {
+	background-color: lightblue;
+	margin: 20px;
+
+
+#poza {
+	display:block;
+	width: 400px;
+	height: 200 px;
+	opacity: 0.6;
+	
+}
+
+#buton {
+	margin-top: 20px;
+}
+
